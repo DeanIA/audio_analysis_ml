@@ -1,0 +1,11 @@
+transformers 
+gdown 
+ffmpeg-python 
+librosa
+datasets
+matplotlib
+evaluate
+torch
+torchcodec
+accelerate
+tensorboard

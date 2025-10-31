@@ -1,0 +1,75 @@
+// ...existing code...
+# Python bytecode, caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+build/
+dist/
+eggs/
+*.egg-info/
+pip-wheel-metadata/
+wheels/
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Testing / coverage
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# IDEs and editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS files
+.DS_Store
+thumbs.db
+
+# Logs and temp
+*.log
+*.tmp
+tmp/
+temp/
+
+# Secrets / credentials
+.envrc
+credentials.json
+*.pem
+*.key
+
+# Project-specific data, models and analyses
+video_ds/
+train_dataset/
+models/
+audio_ds/
+video_ds/
+audio_analysis/
+
+# Large archives
+*.zip
+*.tar.gz
+*.tgz
+*.rar
